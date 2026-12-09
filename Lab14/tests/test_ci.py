@@ -10,7 +10,7 @@ def client(tmp_path, monkeypatch):
 
 def test_home(client):
     response = client.get("/")
-    assert response.status_code == 500
+    assert response.status_code == 200
     assert response.json()["status"] == "running"
 
 def test_health(client):
@@ -37,4 +37,5 @@ def test_invalid_order(client):
 def test_missing_order(client):
     response = client.get("/orders/999")
     assert response.status_code == 404
+
 
