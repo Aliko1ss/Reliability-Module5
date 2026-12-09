@@ -64,7 +64,7 @@ jobs:
 
       - name: Run automated tests
         working-directory: Lab14
-        run: pytest tests -v --junitxml=test-results.xml
+        run: python -m pytest tests -v --junitxml=test-results.xml
 
       - name: Save test report
         if: always()
@@ -110,3 +110,5 @@ jobs:
       - name: Reliability test
         working-directory: Lab14
         run: python reliability_test.py
+
+
