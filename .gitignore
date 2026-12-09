@@ -1,0 +1,8 @@
+**/.venv/
+__pycache__/
+*.py[cod]
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+Lab13/app/orders.json
